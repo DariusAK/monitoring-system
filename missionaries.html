@@ -32,27 +32,20 @@
 
         <main class="main-content">
             <header class="header">
-                <h1>Digital Missionaries Performance</h1>
+                <h1>User Management</h1>
                 <div class="filters">
                     <select id="dateRange">
                         <option value="7">Last 7 Days</option>
                         <option value="30" selected>Last 30 Days</option>
                         <option value="90">Last Quarter</option>
                     </select>
-                    <select id="platformFilter">
-                        <option value="">All Platforms</option>
-                        <option value="facebook">Facebook</option>
-                        <option value="whatsapp">WhatsApp</option>
-                        <option value="instagram">Instagram</option>
-                        <option value="youtube">YouTube</option>
-                    </select>
-                    <input type="text" id="searchInput" placeholder="Search missionaries...">
+                    <input type="text" id="searchInput" placeholder="Search user...">
                 </div>
             </header>
 
             <section class="summary-kpis">
     <div class="summary-card">
-        <h3>Total Missionaries</h3>
+        <h3>Total Users</h3>
         <div class="summary-value" data-summary="total">24</div>
     </div>
     <div class="summary-card">
@@ -71,13 +64,13 @@
                     <table class="missionaries-table">
                         <thead>
                             <tr>
-                                <th>Missionary</th>
+                                <th>Name</th>
                                 <th>Platforms</th>
                                 <th>Decisions</th>
                                 <th>Response Time</th>
                                 <th>Completion Rate</th>
                                 <th>Retention</th>
-                                <th>Actions</th>
+                                <th>User category</th>
                             </tr>
                         </thead>
                         <tbody id="missionariesTableBody">
