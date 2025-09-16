@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Missionaries - DS Uganda M&E</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="top-header">
+    <div class="logo-container">
+        <img src="images/lmu_logo_web.png" alt="DS Uganda Ministry Logo" class="logo-img-real">
+        <h1 class="site-title">Monitoring and Evaluation System</h1>
+    </div>
+</header>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+      
+            <nav>
+                <ul>
+                    <li><a href="index.html">Dashboard</a></li>
+                    <li><a href="platforms.html">Platforms</a></li>
+                    <li><a href="missionaries.html">Users</a></li>
+                    <li><a href="goals.html">Donors</a></li>
+                    <li><a href="reports.html">Reports</a></li>
+                    <li><a href="setting.html">Settings</a></li>
+                    <li><a href="logout.html">Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="header">
+                <h1>Digital Missionaries Performance</h1>
+                <div class="filters">
+                    <select id="dateRange">
+                        <option value="7">Last 7 Days</option>
+                        <option value="30" selected>Last 30 Days</option>
+                        <option value="90">Last Quarter</option>
+                    </select>
+                    <select id="platformFilter">
+                        <option value="">All Platforms</option>
+                        <option value="facebook">Facebook</option>
+                        <option value="whatsapp">WhatsApp</option>
+                        <option value="instagram">Instagram</option>
+                        <option value="youtube">YouTube</option>
+                    </select>
+                    <input type="text" id="searchInput" placeholder="Search missionaries...">
+                </div>
+            </header>
+
+            <section class="summary-kpis">
+    <div class="summary-card">
+        <h3>Total Missionaries</h3>
+        <div class="summary-value" data-summary="total">24</div>
+    </div>
+    <div class="summary-card">
+        <h3>Avg. Retention Rate</h3>
+        <div class="summary-value" data-summary="retention">68%</div>
+    </div>
+    <div class="summary-card">
+        <h3>Total Decisions</h3>
+        <div class="summary-value" data-summary="decisions">1,245</div>
+    </div>
+</section>
+
+            <section class="missionaries-section">
+                <h2>Individual Performance</h2>
+                <div class="table-container">
+                    <table class="missionaries-table">
+                        <thead>
+                            <tr>
+                                <th>Missionary</th>
+                                <th>Platforms</th>
+                                <th>Decisions</th>
+                                <th>Response Time</th>
+                                <th>Completion Rate</th>
+                                <th>Retention</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="missionariesTableBody">
+                            <!-- Table rows will be inserted here by JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="platforms-section">
+                <h2>Platform Effectiveness</h2>
+                <div class="charts-row">
+                    <div class="chart-container">
+                        <canvas id="decisionsByPlatformChart"></canvas>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="conversionRateChart"></canvas>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="js/missionaries.js"></script>
+</body>
+</html>

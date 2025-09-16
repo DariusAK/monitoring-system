@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Platform Analytics - DS Uganda M&E</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="top-header">
+    <div class="logo-container">
+        <img src="images/lmu_logo_web.png" alt="DS Uganda Ministry Logo" class="logo-img-real">
+        <h1 class="site-title">Monitoring and Evaluation System</h1>
+    </div>
+</header>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Dashboard</a></li>
+                    <li><a href="platforms.html">Platforms</a></li>
+                    <li><a href="missionaries.html">Users</a></li>
+                    <li><a href="goals.html">Donors</a></li>
+                    <li><a href="reports.html">Reports</a></li>
+                    <li><a href="setting.html">Settings</a></li>
+                    <li><a href="logout.html">Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="header">
+                <h1>Platforms</h1>
+            </header>
+
+            <section class="summary-kpis">
+                <div class="summary-card">
+                    <h3>YouTube</h3>
+                </div>
+                <div class="summary-card">
+                    <h3>Twitter</h3>
+                </div>
+                <div class="summary-card">
+                    <h3>WhatsApp</h3>
+                </div>
+                <div class="summary-card">
+                    <h3>Instagram</h3>
+                </div>
+                <div class="summary-card">
+                    <h3>Facebook</h3>
+                </div>
+                <div class="summary-card">
+                    <h3>GoogleAds</h3>
+                </div>
+                <div class="summary-card">
+                    <h3>TikTok</h3>
+                </div>
+            </section>
+
+            <section class="platforms-section">
+                <h2>Platform Performance Comparison</h2>
+                <div class="table-container">
+                    <table class="platforms-table">
+                        <thead>
+                            <tr>
+                                <th>Platform</th>
+                                <th>Decisions</th>
+                                <th>Conversion Rate</th>
+                                <th>Cost per Decision</th>
+                                <th>Avg. Response Time</th>
+                                <th>Primary Missionary</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="platformsTableBody">
+                            <!-- Platform data will be loaded here -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="charts-row">
+                <div class="chart-container">
+                    <canvas id="conversionRateChart"></canvas>
+                </div>
+                <div class="chart-container">
+                    <canvas id="costEfficiencyChart"></canvas>
+                </div>
+            </section>
+
+            <section class="platform-trends">
+                <h2>Platform Trends Over Time</h2>
+                <div class="chart-container">
+                    <canvas id="platformTrendsChart"></canvas>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="js/platforms.js"></script>
+</body>
+</html>

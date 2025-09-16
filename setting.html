@@ -1,0 +1,134 @@
+                <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System settings - DS Uganda M&E</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="top-header">
+    <div class="logo-container">
+        <img src="images/lmu_logo_web.png" alt="DS Uganda Ministry Logo" class="logo-img-real">
+        <h1 class="site-title">Monitoring and Evaluation System</h1>
+    </div>
+</header>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <nav>
+                <ul>
+                  <li><a href="index.html">Dashboard</a></li>
+                    <li><a href="platforms.html">Platforms</a></li>
+                    <li><a href="missionaries.html">Users</a></li>
+                    <li><a href="goals.html">Donors</a></li>
+                    <li><a href="reports.html">Reports</a></li>
+                    <li><a href="setting.html">Settings</a></li>
+                    <li><a href="logout.html">Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+        <section data-view="settings">
+                  <div class="crumbs">Settings</div>
+                  <h1>System Settings</h1>
+                  
+                  <div class="grid cols-2">
+                    <div class="card">
+                      <div class="title">System Health</div>
+                      <div class="metric-grid">
+                        <div class="metric-item">
+                          <span class="metric-label">Uptime</span>
+                          <span class="metric-value">99.95%</span>
+                        </div>
+                        <div class="metric-item">
+                          <span class="metric-label">Response Time</span>
+                          <span class="metric-value">128ms</span>
+                        </div>
+                        <div class="metric-item">
+                          <span class="metric-label">Storage Used</span>
+                          <span class="metric-value">42%</span>
+                        </div>
+                        <div class="metric-item">
+                          <span class="metric-label">Last Backup</span>
+                          <span class="metric-value">Today, 02:00</span>
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <div class="card">
+                      <div class="title">User Preferences</div>
+                      <div class="metric-grid">
+                        <div class="metric-item">
+                          <span class="metric-label">Language</span>
+                          <span class="metric-value">English</span>
+                        </div>
+                        <div class="metric-item">
+                          <span class="metric-label">Timezone</span>
+                          <span class="metric-value">EAT (UTC+3)</span>
+                        </div>
+                        <div class="metric-item">
+                          <span class="metric-label">Date Format</span>
+                          <span class="metric-value">DD/MM/YYYY</span>
+                        </div>
+                        <div class="metric-item">
+                          <span class="metric-label">Notifications</span>
+                          <span class="metric-value">Enabled</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div class="card" style="margin-top: 12px;">
+                    <div class="card-header">
+                      <div class="title">Configuration</div>
+                    </div>
+                    <div class="metric-grid">
+                      <div class="metric-item">
+                        <span class="metric-label">Data Retention Policy</span>
+                        <span class="metric-value">24 months</span>
+                      </div>
+                      <div class="metric-item">
+                        <span class="metric-label">Auto-Report Generation</span>
+                        <span class="metric-value">Enabled</span>
+                      </div>
+                      <div class="metric-item">
+                        <span class="metric-label">API Access</span>
+                        <span class="metric-value">Restricted</span>
+                      </div>
+                      <div class="metric-item">
+                        <span class="metric-label">Two-Factor Auth</span>
+                        <span class="metric-value">Required</span>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div class="grid cols-2" style="margin-top: 12px;">
+                    <div class="card">
+                      <div class="title">Backup Status</div>
+                      <div class="metric-item" style="margin-top: 10px;">
+                        <span class="metric-label">Last Successful Backup</span>
+                        <span class="metric-value">Today, 02:00</span>
+                      </div>
+                      <div class="progress-bar" style="margin-top: 8px;">
+                        <div class="progress-fill" style="width: 100%;"></div>
+                      </div>
+                      <button class="btn" style="margin-top: 12px; width: 100%;">Run Backup Now</button>
+                    </div>
+                    
+                    <div class="card">
+                      <div class="title">System Updates</div>
+                      <div class="metric-item" style="margin-top: 10px;">
+                        <span class="metric-label">Current Version</span>
+                        <span class="metric-value">v2.4.1</span>
+                      </div>
+                      <div class="metric-item" style="margin-top: 10px;">
+                        <span class="metric-label">Update Available</span>
+                        <span class="metric-value">v2.5.0</span>
+                      </div>
+                      <button class="btn" style="margin-top: 12px; width: 100%;">Check for Updates</button>
+                    </div>
+                  </div>
+                </section>
+        
+</body>
+</html>

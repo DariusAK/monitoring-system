@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strategic Goals - DS Uganda M&E</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="top-header">
+    <div class="logo-container">
+        <img src="images/lmu_logo_web.png" alt="DS Uganda Ministry Logo" class="logo-img-real">
+        <h1 class="site-title">Monitoring and Evaluation System</h1>
+    </div>
+</header>
+
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <!-- If you have an actual image logo -->
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Dashboard</a></li>
+                <li><a href="platforms.html">Platforms</a></li>
+                <li><a href="missionaries.html">Users</a></li>
+                <li><a href="goals.html">Donors</a></li>
+                <li><a href="reports.html">Reports</a></li>
+                <li><a href="setting.html">Settings</a></li>
+                <li><a href="logout.html">Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="header">
+                <h1>Strategic Goals Tracking</h1>
+                <div class="filters">
+                    <select id="timePeriod">
+                        <option value="monthly">Monthly</option>
+                        <option value="quarterly" selected>Quarterly</option>
+                        <option value="yearly">Yearly</option>
+                    </select>
+                </div>
+            </header>
+
+            <section class="goals-overview">
+                <div class="goals-container" id="goalsContainer">
+                    <!-- Goals will be loaded here -->
+                </div>
+            </section>
+
+            <section class="goals-progress">
+                <h2>Goal Progress Overview</h2>
+                <div class="chart-container">
+                    <canvas id="goalsProgressChart"></canvas>
+                </div>
+            </section>
+
+            <section class="goals-timeline">
+                <h2>Timeline Progress</h2>
+                <div class="chart-container">
+                    <canvas id="timelineChart"></canvas>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="js/goals.js"></script>
+</body>
+</html>

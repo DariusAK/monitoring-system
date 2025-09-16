@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DS Uganda - M&E Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="top-header">
+    <div class="logo-container">
+        <img src="images/lmu_logo_web.png" alt="DS Uganda Ministry Logo" class="logo-img-real">
+        <h1 class="site-title">Monitoring and Evaluation System</h1>
+    </div>
+</header>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+        
+            <nav>
+                <ul>
+                    <li><a href="index.html">Dashboard</a></li>
+                    <li><a href="platforms.html">Platforms</a></li>
+                    <li><a href="missionaries.html">Users</a></li>
+                    <li><a href="goals.html">Donors</a></li>
+                    <li><a href="reports.html">Reports</a></li>
+                    <li><a href="setting.html">Settings</a></li>
+                    <li><a href="logout.html">Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="header">
+                <h1>Dashboard Overview</h1>
+                <div class="date-filter">
+                    <select id="dateRange">
+                        <option value="7">Last 7 Days</option>
+                        <option value="30" selected>Last 30 Days</option>
+                        <option value="90">Last Quarter</option>
+                    </select>
+                </div>
+            </header>
+
+            <section class="kpi-cards">
+                <!-- KPI Cards will be inserted here by JavaScript -->
+            </section>
+
+            <section class="goals-overview">
+                <h2>Strategic Goals Overview</h2>
+                <div class="goals-container">
+                    <!-- Goal Panels will be inserted here by JavaScript -->
+                </div>
+            </section>
+
+            <section class="charts-row">
+                <div class="chart-container">
+                    <canvas id="decisionsChart"></canvas>
+                </div>
+                <div class="chart-container">
+                    <canvas id="platformsChart"></canvas>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="js/script.js"></script>
+    <script>
+// Check if coming from splash screen
+if (!sessionStorage.getItem('splashSeen')) {
+    sessionStorage.setItem('splashSeen', 'true');
+    window.location.href = 'splash.html';
+}
+</script>
+</body>
+</html>

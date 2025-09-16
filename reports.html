@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports - DS Uganda M&E</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="top-header">
+    <div class="logo-container">
+        <img src="images/lmu_logo_web.png" alt="DS Uganda Ministry Logo" class="logo-img-real">
+        <h1 class="site-title">Monitoring and Evaluation System</h1>
+    </div>
+</header>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+          
+            <nav>
+                <ul>
+                    <li><a href="index.html">Dashboard</a></li>
+                    <li><a href="platforms.html">Platforms</a></li>
+                    <li><a href="missionaries.html">Users</a></li>
+                    <li><a href="goals.html">Donors</a></li>
+                    <li><a href="reports.html">Reports</a></li>
+                    <li><a href="setting.html">Settings</a></li>
+                    <li><a href="logout.html">Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="header">
+                <h1>Report Generator</h1>
+                <div class="header-actions">
+                    <button class="btn btn-primary" onclick="generateReport()">Generate Report</button>
+                </div>
+            </header>
+
+            <section class="report-configuration">
+                <h2>Report Configuration</h2>
+                <div class="config-panel">
+                    <div class="config-group">
+                        <label>Report Type:</label>
+                        <select id="reportType">
+                            <option value="monthly">Monthly Performance</option>
+                            <option value="quarterly">Quarterly Review</option>
+                            <option value="annual">Annual Impact Report</option>
+                            <option value="custom">Custom Report</option>
+                        </select>
+                    </div>
+
+                    <div class="config-group">
+                        <label>Date Range:</label>
+                        <div class="date-inputs">
+                            <input type="date" id="startDate">
+                            <span>to</span>
+                            <input type="date" id="endDate">
+                        </div>
+                    </div>
+
+                    <div class="config-group">
+                        <label>Include Sections:</label>
+                        <div class="checkboxes">
+                            <label><input type="checkbox" name="sections" value="executive" checked> Executive Summary</label>
+                            <label><input type="checkbox" name="sections" value="platforms" checked> Platform Performance</label>
+                            <label><input type="checkbox" name="sections" value="missionaries" checked> Missionary Analytics</label>
+                            <label><input type="checkbox" name="sections" value="goals" checked> Strategic Goals</label>
+                            <label><input type="checkbox" name="sections" value="financial"> Financial Metrics</label>
+                        </div>
+                    </div>
+
+                    <div class="config-group">
+                        <label>Format:</label>
+                        <select id="reportFormat">
+                            <option value="pdf">PDF</option>
+                            <option value="excel">Excel</option>
+                            <option value="html">Web Page</option>
+                        </select>
+                    </div>
+                </div>
+            </section>
+
+            <section class="report-templates">
+                <h2>Quick Reports</h2>
+                <div class="template-grid">
+                    <div class="template-card">
+                        <h3>Monthly Snapshot</h3>
+                        <p>Quick overview of key metrics for the current month</p>
+                        <button class="btn btn-secondary" onclick="generateQuickReport('monthly')">Generate</button>
+                    </div>
+                    <div class="template-card">
+                        <h3>Donor Report</h3>
+                        <p>Fundraising performance and donor metrics</p>
+                        <button class="btn btn-secondary" onclick="generateQuickReport('donor')">Generate</button>
+                    </div>
+                    <div class="template-card">
+                        <h3>Missionary Performance</h3>
+                        <p>Individual missionary analytics and achievements</p>
+                        <button class="btn btn-secondary" onclick="generateQuickReport('missionary')">Generate</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="report-history">
+                <h2>Recent Reports</h2>
+                <div class="history-list">
+                    <div class="history-item">
+                        <div class="report-info">
+                            <h4>October 2023 Performance Report</h4>
+                            <p>Generated on Oct 31, 2023 - PDF Format</p>
+                        </div>
+                        <div class="report-actions">
+                            <button class="btn btn-sm">Download</button>
+                            <button class="btn btn-sm">Regenerate</button>
+                        </div>
+                    </div>
+                    <div class="history-item">
+                        <div class="report-info">
+                            <h4>Q3 2023 Quarterly Review</h4>
+                            <p>Generated on Oct 1, 2023 - Excel Format</p>
+                        </div>
+                        <div class="report-actions">
+                            <button class="btn btn-sm">Download</button>
+                            <button class="btn btn-sm">Regenerate</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="js/reports.js"></script>
+</body>
+</html>
